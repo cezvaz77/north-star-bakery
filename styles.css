@@ -56,3 +56,11 @@ footer p { margin: 0; }
   .bread-details { flex-direction: row; align-items: flex-start; }
   .bread-details > * { flex: 1 1 0; min-width: 0; margin: 0; }
 }
+
+/* Touchstone 4 interactive controls */
+.favorite-button { margin: 0 0 1rem; cursor: pointer; }
+.favorite-button[aria-pressed="true"] { background: var(--peach); color: var(--charcoal); }
+#saved-panel select { max-width: 24rem; }
+.field-error { display: block; color: var(--brown); font-weight: bold; }
+[aria-invalid="true"] { border: 3px solid var(--brown); }
+#form-status, #preference-status { font-weight: bold; }

@@ -21,9 +21,19 @@
   </header>
   <main id="main-content">
     <h1>Our baked goods</h1>
+    <section id="saved-panel" aria-labelledby="saved-title">
+      <h2 id="saved-title">Plan your bakery visit</h2>
+      <label for="preference">Preferred product category</label>
+      <select id="preference"><option value="">No preference</option><option>Breads</option><option>Pastries</option><option>Cakes</option></select>
+      <p id="preference-status" role="status"></p>
+      <h2>My favorites (<span id="favorite-count">0</span>)</h2>
+      <ul id="favorite-list" aria-live="polite"></ul>
+      <p>Save items below to remember them for your next visit.</p>
+    </section>
     <div class="content-grid">
     <section>
       <h2>Breads</h2>
+      <button type="button" class="favorite-button" data-product="Breads" aria-pressed="false">Save Breads</button>
       <div class="bread-details">
       <div>
       <img src="images/bakery-bread_c.png" alt="Freshly baked bread">
@@ -39,11 +49,13 @@
     </section>
     <section>
       <h2>Pastries</h2>
+      <button type="button" class="favorite-button" data-product="Pastries" aria-pressed="false">Save Pastries</button>
       <p>Sweet breakfast treats for a morning on the go.</p>
       <p>Sample prices: $3-$6 each.</p>
     </section>
     <section>
       <h2>Cakes</h2>
+      <button type="button" class="favorite-button" data-product="Cakes" aria-pressed="false">Save Cakes</button>
       <p>Celebration cakes for birthdays and special gatherings.</p>
       <p>Sample prices: $25-$60, depending on size.</p>
     </section>
@@ -53,5 +65,6 @@
   <footer>
     <p>North Star Bakery | Neighborhood baking</p>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>

@@ -30,37 +30,39 @@
       <h2>Send a request</h2>
       <p>All fields are required unless marked optional.
         This practice form does not transmit orders.</p>
-      <form action="contact.html" method="post">
+      <form id="request-form" action="contact.html" method="post">
         <fieldset>
           <legend>Contact information</legend>
           <p><label for="name">Full name</label>
-            <input id="name" name="name" type="text" required></p>
+            <input id="name" aria-describedby="name-error" name="name" type="text" required><span class="field-error" id="name-error" aria-live="polite"></span></p>
           <p><label for="email">Email address</label>
-            <input id="email" name="email" type="email" required></p>
+            <input id="email" aria-describedby="email-error" name="email" type="email" required><span class="field-error" id="email-error" aria-live="polite"></span></p>
         </fieldset>
         <fieldset>
           <legend>Request details</legend>
           <p><label for="request">Request type</label>
-            <select id="request" name="request" required>
+            <select id="request" aria-describedby="request-error" name="request" required>
               <option value="">Choose a request type</option>
               <option value="preorder">Preorder</option>
               <option value="question">General question</option>
-            </select></p>
+            </select><span class="field-error" id="request-error" aria-live="polite"></span></p>
           <p><label for="pickup">Pickup date (optional for questions)</label>
             <input id="pickup" name="pickup" type="date"></p>
           <p><label for="details">Item details or question</label>
-            <textarea id="details" name="details" required
-              rows="4" cols="30"></textarea></p>
+            <textarea id="details" aria-describedby="details-error" name="details" required
+              rows="4" cols="30"></textarea><span class="field-error" id="details-error" aria-live="polite"></span></p>
           <p><label for="allergies">Allergy notes (optional)</label>
             <textarea id="allergies" name="allergies"
               rows="3" cols="30"></textarea></p>
         </fieldset>
         <button type="submit">Submit request</button>
+      <p id="form-status" role="status"></p>
       </form>
     </section>
   </main>
   <footer>
     <p>North Star Bakery | Neighborhood baking</p>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
